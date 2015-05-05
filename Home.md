@@ -1,5 +1,6 @@
 Welcome to the Sprite-Packer wiki!
 
+```
 TODO:
 Compiled Software Application : DONE
 
@@ -16,3 +17,4 @@ Testing and GUI Documentation :
     Documentation of testing : 
 
 Help and User Guide : 
+```
