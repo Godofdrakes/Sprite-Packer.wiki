@@ -12,7 +12,7 @@ XML Design Specifications :
 
 Testing and GUI Documentation : 
     Testing : DONE
-    Documentation of testing : 
+    Documentation of testing : DONE
 
 Help and User Guide : 
 ```
