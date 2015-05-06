@@ -1,4 +1,4 @@
-### Example
+### Example of exported XML
 ```XML
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SpriteSheet Padding="5" Count="3">
