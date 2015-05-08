@@ -14,4 +14,5 @@ All files will be created in the location you select.
 A FileName.XML file will be created along with a FileName_##.PNG file for each animation in your sprite sheet, where FileName is the file name you give it and ## being the number of that animation in your Sprite Sheet.
 
 ### 4. Opening an Existing Sprite Sheet
-So long as the XML and all it's accompanying .PNG files are kept together you can open the saved Sprite Sheet without having to pass around the image files used to build the Sprite Sheet. All necessary image data will be pulled from the .PNG files themselves.
+So long as the .XML and all it's accompanying .PNG files are kept together you can open the saved Sprite Sheet without having to pass around the image files used to build the Sprite Sheet. All necessary image data will be pulled from the .PNG files themselves.
+This is done by clicking 'File > Open', or pressing 'Ctrl + O' and selecting the .XML file to open.
