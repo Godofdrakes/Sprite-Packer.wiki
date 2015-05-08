@@ -9,11 +9,11 @@ Project Solution and Folders :
 
 Analysis and Design Documentation : 
 
-XML Design Specifications : 
+XML Design Specifications : DONE
 
 Testing and GUI Documentation : 
     Testing : DONE
     Documentation of testing : DONE
 
-Help and User Guide : 
+Help and User Guide : DONE
 ```
