@@ -14,45 +14,39 @@ double right = ( (double)Image.Position.X + (double)Image.Size.Width) / (double)
 ### Example of exported XML
 ```XML
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<SpriteSheet Padding="5" Count="3">
-  <Animation Name="One Box" FileName="Test_0.png">
-    <Size Width="52" Height="52" />
-    <Sprites Count="1">
-      <Image Name="Box A">
-        <Size Width="42" Height="42" />
-        <Position X="5" Y="5" />
-      </Image>
-    </Sprites>
+<SpriteSheet Count="3">
+  <Animation Name="Animation" Count="3" FileName="test_0.png">
+    <Image Name="Sprite_Packer.SpriteImage">
+      <Size Width="32" Height="32" />
+      <Position X="5" Y="5" />
+    </Image>
+    <Image Name="Sprite_Packer.SpriteImage">
+      <Size Width="32" Height="32" />
+      <Position X="42" Y="5" />
+    </Image>
+    <Image Name="Sprite_Packer.SpriteImage">
+      <Size Width="32" Height="32" />
+      <Position X="79" Y="5" />
+    </Image>
+    <Size Width="116" Height="42" />
   </Animation>
-  <Animation Name="Two Box" FileName="Test_1.png">
-    <Size Width="99" Height="52" />
-    <Sprites Count="2">
-      <Image Name="Box A">
-        <Size Width="42" Height="42" />
-        <Position X="5" Y="5" />
-      </Image>
-      <Image Name="Box B">
-        <Size Width="42" Height="42" />
-        <Position X="52" Y="5" />
-      </Image>
-    </Sprites>
+  <Animation Name="Animation" Count="2" FileName="test_1.png">
+    <Image Name="Sprite_Packer.SpriteImage">
+      <Size Width="32" Height="32" />
+      <Position X="5" Y="5" />
+    </Image>
+    <Image Name="Sprite_Packer.SpriteImage">
+      <Size Width="32" Height="32" />
+      <Position X="42" Y="5" />
+    </Image>
+    <Size Width="79" Height="42" />
   </Animation>
-  <Animation Name="Three Box" FileName="Test_2.png">
-    <Size Width="146" Height="52" />
-    <Sprites Count="3">
-      <Image Name="Box A">
-        <Size Width="42" Height="42" />
-        <Position X="5" Y="5" />
-      </Image>
-      <Image Name="Box B">
-        <Size Width="42" Height="42" />
-        <Position X="52" Y="5" />
-      </Image>
-      <Image Name="Box C">
-        <Size Width="42" Height="42" />
-        <Position X="99" Y="5" />
-      </Image>
-    </Sprites>
+  <Animation Name="Animation" Count="1" FileName="test_2.png">
+    <Image Name="Sprite_Packer.SpriteImage">
+      <Size Width="32" Height="32" />
+      <Position X="5" Y="5" />
+    </Image>
+    <Size Width="42" Height="42" />
   </Animation>
 </SpriteSheet>
 ```
